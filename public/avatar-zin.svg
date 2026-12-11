@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Portrait of Zin Min Khant">
+  <defs>
+    <linearGradient id="zin-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a352d" />
+      <stop offset="1" stop-color="#201714" />
+    </linearGradient>
+    <linearGradient id="zin-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#39323f" />
+      <stop offset="1" stop-color="#1d1a23" />
+    </linearGradient>
+  </defs>
+  <rect width="80" height="80" fill="url(#zin-bg)" />
+  <path d="M8 80c1-16 13-25 32-25s31 9 32 25Z" fill="url(#zin-top)" />
+  <path d="M34 47h12v13c0 4-12 4-12 0Z" fill="#d29a76" />
+  <ellipse cx="40" cy="33" rx="15.5" ry="18.5" fill="#e6ae89" />
+  <path d="M23 36c-1-16 7-24 17-24s18 8 17 24c-1-7-4-11-8-13-3 4-15 6-22 1-2 3-3 7-4 12Z" fill="#241613" />
+  <path d="M23 34c-2 8-1 18 2 25l6-3c-4-8-5-16-4-23Z" fill="#241613" />
+  <path d="M57 34c2 8 1 18-2 25l-6-3c4-8 5-16 4-23Z" fill="#241613" />
+  <circle cx="34.5" cy="33" r="1.5" fill="#2a1c17" />
+  <circle cx="45.5" cy="33" r="1.5" fill="#2a1c17" />
+  <path d="M35.5 41c2.5 2.5 6.5 2.5 9 0" fill="none" stroke="#a8614e" stroke-width="1.6" stroke-linecap="round" />
+</svg>
