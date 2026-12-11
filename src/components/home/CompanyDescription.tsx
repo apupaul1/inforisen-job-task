@@ -1,17 +1,17 @@
 "use client";
 
-import type { ComponentProps, ComponentType, Ref, SVGProps } from "react";
+import type { ComponentType, SVGProps } from "react";
 import { Button, Card, Chip } from "@heroui/react";
 import {
   ArrowUpRight,
   Box,
-  CrownDiamond,
   FileCheck,
   Person,
   Persons,
   TargetDart,
   Ticket,
 } from "@gravity-ui/icons";
+import TextStat from "@/components/shared/TextStat";
 
 type Icon = ComponentType<SVGProps<SVGSVGElement>>;
 
@@ -72,22 +72,6 @@ function Sparkle({ className }: { className?: string }) {
   );
 }
 
-function linkRender(href: string) {
-  function AnchorLink({ className, children, ref }: ComponentProps<"button">) {
-    return (
-      <a
-        className={className}
-        href={href}
-        ref={ref as unknown as Ref<HTMLAnchorElement>}
-      >
-        {children}
-      </a>
-    );
-  }
-
-  return AnchorLink;
-}
-
 export default function CompanyDescription() {
   return (
     <section
@@ -112,24 +96,17 @@ export default function CompanyDescription() {
       <Sparkle className="absolute left-1/3 top-1/3 z-0 hidden size-10 text-accent/90 lg:block" />
 
       <div className="relative z-10 mx-auto w-full max-w-275 px-6 pb-20 pt-14 lg:pt-20">
+        <TextStat>Global Leader in SMM</TextStat>
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-5">
           <div className="lg:col-span-3">
-            <Chip
-              className="border border-white/15 bg-white/5 text-white/80"
-              variant="tertiary"
-            >
-              <CrownDiamond className="size-3 text-accent" />
-              <Chip.Label>Global Leader in SMM</Chip.Label>
-            </Chip>
-
             <h1
-              className="mt-4 text-3xl font-semibold leading-tight text-accent"
+              className="mt-4 text-3xl font-semibold leading-tight text-accent font-mono"
               id="hero-heading"
             >
               #1 Global Growth Platform
             </h1>
 
-            <p className="mt-3 max-w-xl text-xl font-light leading-snug tracking-wide sm:text-2xl lg:text-3xl">
+            <p className="mt-3 max-w-xl text-2xl font-mono font-light leading-snug tracking-wide">
               <span className="block">Join us today, and let&apos;s take</span>
               <span className="block">your social media expertise</span>
               <span className="block">to the next level!</span>
@@ -137,17 +114,14 @@ export default function CompanyDescription() {
           </div>
 
           <div className="lg:col-span-2 lg:pt-2">
-            <p className="max-w-md text-xs font-light leading-relaxed text-white/60">
+            <p className="max-w-md text-xs font-medium font-sans leading-relaxed text-white/90">
               We started as a wholesale SMM panel built for resellers. We grew
               into a platform trusted by creators, agencies, and brands across
               20+ countries, with one dashboard, fast delivery, and pricing that
               actually leaves room for profit.
             </p>
 
-            <Button
-              className="mt-5 rounded-lg shadow-lg shadow-accent/30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-              render={linkRender("#contact")}
-            >
+            <Button className="mt-5 rounded-lg shadow-lg shadow-accent/70 bg-[url('/btn-bg.png')] bg-cover bg-center bg-no-repeat border border-white/70">
               Get in Touch
               <ArrowUpRight />
             </Button>
@@ -158,7 +132,7 @@ export default function CompanyDescription() {
         <div className="mt-16 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 lg:gap-y-14">
           {stats.map(({ label, value, icon: Icon, glow }, index) => (
             <Card
-              className={`relative min-h-28 overflow-hidden rounded-xl border border-white/10 bg-ink-soft shadow-none transition-colors hover:border-accent/30 ${
+              className={`relative min-h-28 overflow-hidden rounded-xl border border-accent/20 bg-ink-soft shadow-none transition-colors outline outline-accent/40 outline-offset-2 ${
                 index === 4
                   ? "lg:col-start-2 lg:row-start-2"
                   : index === 5
@@ -185,10 +159,7 @@ export default function CompanyDescription() {
         </div>
 
         <div className="mt-16 flex justify-center">
-          <Button
-            className="rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-            render={linkRender("#pricing")}
-          >
+          <Button className="rounded-lg shadow-lg shadow-accent/70 bg-[url('/btn-bg.png')] bg-cover bg-center bg-no-repeat border border-white/70">
             Starting Prices
             <ArrowUpRight />
           </Button>

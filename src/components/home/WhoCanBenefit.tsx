@@ -4,35 +4,7 @@ import { useState } from "react";
 import type { ComponentProps, Ref } from "react";
 import { Button, Chip } from "@heroui/react";
 import { ArrowUpRight, Minus, Plus } from "@gravity-ui/icons";
-
-function Sparkle({ className }: { className?: string }) {
-  return (
-    <svg
-      aria-hidden="true"
-      className={className}
-      fill="currentColor"
-      viewBox="0 0 24 24"
-    >
-      <path d="M12 0c.82 6.9 4.28 10.36 12 12-7.72 1.64-11.18 5.1-12 12-.82-6.9-4.28-10.36-12-12C7.72 10.36 11.18 6.9 12 0Z" />
-    </svg>
-  );
-}
-
-function linkRender(href: string) {
-  function AnchorLink({ className, children, ref }: ComponentProps<"button">) {
-    return (
-      <a
-        className={className}
-        href={href}
-        ref={ref as unknown as Ref<HTMLAnchorElement>}
-      >
-        {children}
-      </a>
-    );
-  }
-
-  return AnchorLink;
-}
+import Sparkle from "@/components/shared/Sparkle";
 
 const audiences = [
   {
@@ -148,7 +120,6 @@ export default function WhoCanBenefit() {
 
             <Button
               className="mt-6 rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-              render={linkRender("#signup")}
             >
               Start Now
               <ArrowUpRight />

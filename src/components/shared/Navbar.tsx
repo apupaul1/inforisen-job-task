@@ -51,7 +51,7 @@ export default function Navbar() {
         </div>
         <ul className="hidden items-center gap-8 md:flex font-sans font-normal text-sm text-foreground">{navLinks}</ul>
         <div className="hidden items-center gap-4 md:flex">
-          <Link href="#" className="text-sm"><Lock/> Sign Up</Link>
+          <Link href="#" className="text-sm"> <Lock className="mr-2"/> Sign Up</Link>
           <ThemeToggler></ThemeToggler>
         </div>
       </header>

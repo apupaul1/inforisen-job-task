@@ -14,37 +14,11 @@ import {
   StarFill,
   Wallet,
 } from "@gravity-ui/icons";
+import Sparkle from "@/components/shared/Sparkle";
 
 type Icon = ComponentType<SVGProps<SVGSVGElement>>;
 
-function Sparkle({ className }: { className?: string }) {
-  return (
-    <svg
-      aria-hidden="true"
-      className={className}
-      fill="currentColor"
-      viewBox="0 0 24 24"
-    >
-      <path d="M12 0c.82 6.9 4.28 10.36 12 12-7.72 1.64-11.18 5.1-12 12-.82-6.9-4.28-10.36-12-12C7.72 10.36 11.18 6.9 12 0Z" />
-    </svg>
-  );
-}
 
-function linkRender(href: string) {
-  function AnchorLink({ className, children, ref }: ComponentProps<"button">) {
-    return (
-      <a
-        className={className}
-        href={href}
-        ref={ref as unknown as Ref<HTMLAnchorElement>}
-      >
-        {children}
-      </a>
-    );
-  }
-
-  return AnchorLink;
-}
 
 const advantages: {
   title: string;
@@ -195,7 +169,6 @@ export default function Advantages() {
         <div className="mt-10 flex justify-center">
           <Button
             className="rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-            render={linkRender("#services")}
           >
             See More
             <ArrowUpRight />

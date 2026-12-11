@@ -22,7 +22,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Inforisen — #1 Global Growth Platform",
+  title: "Inforisen — Global Growth Platform",
   description:
     "A wholesale SMM panel built for resellers, trusted by creators, agencies, and brands across 20+ countries.",
 };

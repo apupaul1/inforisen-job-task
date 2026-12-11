@@ -1,19 +1,7 @@
 import { Fragment } from "react";
 import { Card, Chip } from "@heroui/react";
 import Image from "next/image";
-
-function Sparkle({ className }: { className?: string }) {
-  return (
-    <svg
-      aria-hidden="true"
-      className={className}
-      fill="currentColor"
-      viewBox="0 0 24 24"
-    >
-      <path d="M12 0c.82 6.9 4.28 10.36 12 12-7.72 1.64-11.18 5.1-12 12-.82-6.9-4.28-10.36-12-12C7.72 10.36 11.18 6.9 12 0Z" />
-    </svg>
-  );
-}
+import Sparkle from "@/components/shared/Sparkle";
 
 type Country = {
   id: number;
@@ -89,10 +77,7 @@ export default function Countries() {
       aria-labelledby="countries-heading"
       className="relative isolate overflow-hidden bg-ink font-display text-white"
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0"
-      >
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         <div className="absolute inset-x-0 top-0 h-1/2 bg-linear-to-b from-amber-900/20 to-transparent" />
         <div className="absolute -left-48 -top-48 size-128 rounded-full bg-orange-900/30 blur-3xl" />
         <div className="absolute left-0 top-0 size-96 rounded-full bg-amber-900/20 blur-3xl" />

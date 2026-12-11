@@ -20,6 +20,7 @@ import {
   Xmark,
 } from "@gravity-ui/icons";
 import Sparkle from "@/components/shared/Sparkle";
+import TextStat from "@/components/shared/TextStat";
 
 type Icon = ComponentType<SVGProps<SVGSVGElement>>;
 
@@ -29,23 +30,6 @@ type Platform = {
   color: string;
   copy: string;
 };
-
-
-function linkRender(href: string) {
-  function AnchorLink({ className, children, ref }: ComponentProps<"button">) {
-    return (
-      <a
-        className={className}
-        href={href}
-        ref={ref as unknown as Ref<HTMLAnchorElement>}
-      >
-        {children}
-      </a>
-    );
-  }
-
-  return AnchorLink;
-}
 
 const copyFor = (name: string) =>
   `Use our ${name} SMM panel to extend your reach and drive meaningful engagement. Choose a reputable and trustworthy provider that prioritizes security and follows best practices to keep your accounts safe.`;
@@ -168,23 +152,18 @@ export default function Services() {
         </div>
 
         <div className="mt-4 text-center">
-          <Chip
-            className="border border-accent/40 bg-accent/10 text-accent uppercase"
-            variant="tertiary"
-          >
-            SMM Panel Services
-          </Chip>
+          <TextStat> SMM Panel Services</TextStat>
         </div>
 
         <h2
-          className="mt-4 text-balance text-center text-2xl font-semibold lg:text-3xl"
+          className="mt-4 text-balance font-mono text-center text-2xl font-semibold"
           id="services-heading"
         >
           Our Affordable <span className="text-accent">SMM Panel Services</span>{" "}
           For Your Brand Success
         </h2>
 
-        <p className="mx-auto mt-3 max-w-2xl text-center text-xs leading-relaxed text-white/60">
+        <p className="mx-auto mt-3 max-w-2xl text-center text-xs leading-relaxed text-white/80">
           Our social media marketing panel services cover every major platform
           at prices starting at $0.01. Resellers, creators, and businesses use
           our panel to grow their follower base, increase engagement, and drive
@@ -220,7 +199,7 @@ export default function Services() {
           })}
         </div>
 
-        <Card className="mt-10 overflow-hidden rounded-xl border border-accent/50 bg-ink-soft p-0 shadow-none">
+        <Card className=" mt-10 overflow-hidden rounded-xl border border-[#FDF5A6] bg-ink-soft p-0 shadow-none">
           <div className="grid lg:grid-cols-2">
             <div className="relative h-72 lg:h-96">
               <Image
@@ -248,7 +227,6 @@ export default function Services() {
               </p>
               <Button
                 className="mt-6 w-fit rounded-lg shadow-lg shadow-accent/30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-                render={linkRender("#services")}
               >
                 Our {active.name} Service
                 <ArrowUpRight />
@@ -260,7 +238,6 @@ export default function Services() {
         <div className="mt-10 flex justify-center">
           <Button
             className="rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-            render={linkRender("#pricing")}
           >
             View More Services &amp; Prices
             <ArrowUpRight />

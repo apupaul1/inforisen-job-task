@@ -3,35 +3,8 @@
 import type { ComponentProps, Ref } from "react";
 import { Button, Chip } from "@heroui/react";
 import { ArrowUpRight } from "@gravity-ui/icons";
-
-function Sparkle({ className }: { className?: string }) {
-  return (
-    <svg
-      aria-hidden="true"
-      className={className}
-      fill="currentColor"
-      viewBox="0 0 24 24"
-    >
-      <path d="M12 0c.82 6.9 4.28 10.36 12 12-7.72 1.64-11.18 5.1-12 12-.82-6.9-4.28-10.36-12-12C7.72 10.36 11.18 6.9 12 0Z" />
-    </svg>
-  );
-}
-
-function linkRender(href: string) {
-  function AnchorLink({ className, children, ref }: ComponentProps<"button">) {
-    return (
-      <a
-        className={className}
-        href={href}
-        ref={ref as unknown as Ref<HTMLAnchorElement>}
-      >
-        {children}
-      </a>
-    );
-  }
-
-  return AnchorLink;
-}
+import Sparkle from "@/components/shared/Sparkle";
+import TextStat from "@/components/shared/TextStat";
 
 export default function StorySection() {
   return (
@@ -39,10 +12,7 @@ export default function StorySection() {
       aria-labelledby="story-heading"
       className="relative isolate overflow-hidden bg-ink font-display text-white"
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0"
-      >
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         <div className="absolute -left-40 -top-24 size-80 rounded-full bg-accent/10 blur-3xl" />
         <div className="absolute -right-32 top-1/2 size-96 -translate-y-1/2 rounded-full bg-accent/20 blur-3xl" />
       </div>
@@ -62,18 +32,10 @@ export default function StorySection() {
             </div>
 
             <div className="mt-4">
-              <Chip
-                className="border border-accent/40 bg-accent/10 text-accent"
-                variant="tertiary"
-              >
-                Our Story
-              </Chip>
+              <TextStat>SMM Panel Services Provider</TextStat>
             </div>
 
-            <h2
-              className="mt-4 text-2xl font-semibold"
-              id="story-heading"
-            >
+            <h2 className="mt-4 text-2xl font-semibold font-mono">
               The Story Behind <span className="text-accent">Inforisen</span>
             </h2>
 
@@ -85,10 +47,7 @@ export default function StorySection() {
               and margins that leave room for profit.
             </p>
 
-            <Button
-              className="mt-6 rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-              render={linkRender("#about")}
-            >
+            <Button className="mt-6 rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
               More About Us
               <ArrowUpRight />
             </Button>
@@ -102,21 +61,21 @@ export default function StorySection() {
 
             <div
               aria-hidden="true"
-              className="absolute inset-0 rounded-full border border-accent/10"
+              className="absolute inset-10 rounded-full border border-[#FE651180]"
             />
             <div
               aria-hidden="true"
-              className="absolute -inset-4 rounded-full border border-dashed border-accent/20"
+              className="absolute inset-2 rounded-full border border-[#FE651180]"
             />
             <div
               aria-hidden="true"
-              className="absolute inset-4 rounded-full border border-accent/20"
+              className="absolute inset-18 rounded-full border border-[#FE651180]"
             />
 
-            <div className="absolute inset-6 flex items-center justify-center rounded-full bg-linear-to-br from-orange-400 via-accent to-orange-600 shadow-2xl shadow-accent/40">
-              <div className="flex size-full items-center justify-center rounded-full border border-white/25">
-                <div className="flex size-4/5 items-center justify-center rounded-full border border-white/20 bg-linear-to-br from-orange-500 to-orange-700">
-                  <span className="text-8xl font-bold leading-none text-white/95">
+            <div className="absolute inset-20 flex items-center justify-center rounded-full ">
+              <div className="flex size-full items-center justify-center rounded-full ">
+                <div className="flex size-4/5 items-center justify-center rounded-full bg-[#FE711F]">
+                  <span className="text-[130px] font-bold leading-none text-white/95 rotate-20">
                     ₿
                   </span>
                 </div>
