@@ -21,6 +21,7 @@ import {
 } from "@gravity-ui/icons";
 import Sparkle from "@/components/shared/Sparkle";
 import TextStat from "@/components/shared/TextStat";
+import PrimaryButton from "@/components/shared/PrimaryButton";
 
 type Icon = ComponentType<SVGProps<SVGSVGElement>>;
 
@@ -225,23 +226,13 @@ export default function Services() {
               <p className="mt-3 text-xs leading-relaxed text-white/60">
                 {active.copy}
               </p>
-              <Button
-                className="mt-6 w-fit rounded-lg shadow-lg shadow-accent/30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-              >
-                Our {active.name} Service
-                <ArrowUpRight />
-              </Button>
+              <PrimaryButton> Our {active.name} Service</PrimaryButton>
             </div>
           </div>
         </Card>
 
         <div className="mt-10 flex justify-center">
-          <Button
-            className="rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-          >
-            View More Services &amp; Prices
-            <ArrowUpRight />
-          </Button>
+          <PrimaryButton>View More Services &amp; Prices</PrimaryButton>
         </div>
 
         <Separator className="mt-12 bg-white/10" />

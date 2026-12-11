@@ -1,12 +1,13 @@
 import Sparkle from "@/components/shared/Sparkle";
+import TextStat from "@/components/shared/TextStat";
 import { Chip } from "@heroui/react";
 import Image from "next/image";
 
 function Rating() {
   return (
-    <div aria-label="Rated 5 out of 5 stars" className="review-rating">
+    <div aria-label="Rated 5 out of 5 stars" className="mt-2">
       {Array.from({ length: 5 }, (_, index) => (
-        <span aria-hidden="true" key={index}>
+        <span aria-hidden="true" key={index} className="text-amber-500 text-2xl">
           ★
         </span>
       ))}
@@ -42,45 +43,42 @@ export default function ReviewPlatforms() {
         </div>
 
         <div className="mt-4 text-center">
-          <Chip
-            className="border border-accent/40 bg-accent/10 text-accent"
-            variant="tertiary"
-          >
-            Why Choose Us
-          </Chip>
+          <TextStat>Why Choose Us</TextStat>
         </div>
 
-        <h2
-          className="mt-4 text-balance text-center text-2xl font-semibold"
-          id="reviews-heading"
-        >
+        <h2 className="mt-2 font-mono text-center text-xl font-medium">
           Why Users Choose Us?
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-3">
-          <article aria-label="Google reviews" className="review-card">
-            <div aria-hidden="true" className="review-brand google-brand">
-              <span>G</span>
-              <span>o</span>
-              <span>o</span>
-              <span>g</span>
-              <span>l</span>
-              <span>e</span>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+
+          <article aria-label="Google reviews" className="border border-[#FDF5A6] rounded-lg text-center py-8">
+            <div aria-hidden="true" className="w-1/2 mx-auto">
+              <Image src={"/google.png"} alt="Google" width={150} height={150} />
             </div>
             <Rating />
           </article>
 
-          <article aria-label="Trustpilot reviews" className="review-card">
-            <div aria-hidden="true" className="review-brand trustpilot-brand">
-              <span className="trustpilot-star">★</span>
-              <span>Trustpilot</span>
+          <article aria-label="Trustpilot reviews" className="border border-[#FDF5A6] rounded-lg text-center py-8">
+            <div aria-hidden="true" className="w-1/2 mx-auto">
+              <Image
+                src={"/trustpilot.png"}
+                alt="Google"
+                width={150}
+                height={150}
+              />
             </div>
             <Rating />
           </article>
 
-          <article aria-label="Facebook reviews" className="review-card">
-            <div aria-hidden="true" className="review-brand facebook-brand">
-              facebook
+          <article aria-label="Facebook reviews" className="border border-[#FDF5A6] rounded-lg text-center py-8">
+            <div aria-hidden="true" className="w-1/2 mx-auto">
+              <Image
+                src={"/facebook.png"}
+                alt="Google"
+                width={150}
+                height={150}
+              />
             </div>
             <Rating />
           </article>

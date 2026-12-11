@@ -2,6 +2,7 @@ import { Fragment } from "react";
 import { Card, Chip } from "@heroui/react";
 import Image from "next/image";
 import Sparkle from "@/components/shared/Sparkle";
+import TextStat from "@/components/shared/TextStat";
 
 type Country = {
   id: number;
@@ -96,12 +97,10 @@ export default function Countries() {
         </div>
 
         <div className="mt-4 text-center">
-          <Chip
-            className="border border-accent/40 bg-accent/10 text-accent"
-            variant="tertiary"
+          <TextStat
           >
             SMM Panel Provider
-          </Chip>
+          </TextStat>
         </div>
 
         <h2

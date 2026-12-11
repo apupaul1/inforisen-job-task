@@ -5,6 +5,8 @@ import Image from "next/image";
 import { Button, Card, Chip } from "@heroui/react";
 import { ArrowUpRight } from "@gravity-ui/icons";
 import Sparkle from "@/components/shared/Sparkle";
+import TextStat from "@/components/shared/TextStat";
+import PrimaryButton from "@/components/shared/PrimaryButton";
 
 const posts = [
   {
@@ -19,7 +21,8 @@ const posts = [
     image: "/blog-cubes.png",
     tag: "Marketing",
     date: "Sunday, 08 Mar 2026",
-    title: "Buy the Best and Cheapest TikTok SMM Panel Service in Thailand from",
+    title:
+      "Buy the Best and Cheapest TikTok SMM Panel Service in Thailand from",
     description:
       "Welcome to the most complete guide on TikTok SMM Panel! If you want to improve your TikTok presence, gain more followers, likes, views, and comments...",
   },
@@ -53,13 +56,7 @@ export default function BlogPosts() {
         </div>
 
         <div className="mt-3 text-center">
-          <Chip
-            className="border border-accent/40 bg-accent/10 text-accent"
-            size="sm"
-            variant="tertiary"
-          >
-            Our Blogs
-          </Chip>
+          <TextStat>Our Blogs</TextStat>
         </div>
 
         <h2
@@ -119,12 +116,7 @@ export default function BlogPosts() {
         </div>
 
         <div className="mt-10 flex justify-center">
-          <Button
-            className="rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-          >
-            View Our All Blog Post
-            <ArrowUpRight />
-          </Button>
+          <PrimaryButton> View Our All Blog Post</PrimaryButton>
         </div>
       </div>
     </section>

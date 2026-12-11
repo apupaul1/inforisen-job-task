@@ -6,6 +6,8 @@ import { Button, Chip } from "@heroui/react";
 import { ArrowUpRight, Minus, Plus } from "@gravity-ui/icons";
 import Image from "next/image";
 import Sparkle from "@/components/shared/Sparkle";
+import TextStat from "@/components/shared/TextStat";
+import PrimaryButton from "@/components/shared/PrimaryButton";
 
 const faqs = [
   {
@@ -69,10 +71,7 @@ export default function Faq() {
       <div className="relative z-10 mx-auto w-full max-w-6xl px-6 py-16 lg:px-8">
         <div className="grid items-start gap-10 md:grid-cols-12 md:gap-12">
           <div className="md:col-span-4">
-            <div
-              aria-hidden="true"
-              className="flex items-end gap-2 text-white"
-            >
+            <div aria-hidden="true" className="flex items-end gap-2 text-white">
               <Sparkle className="size-2 opacity-70" />
               <Sparkle className="size-3" />
               <Sparkle className="size-4" />
@@ -81,12 +80,7 @@ export default function Faq() {
             </div>
 
             <div className="mt-4">
-              <Chip
-                className="border border-accent/40 bg-accent/10 text-accent"
-                variant="tertiary"
-              >
-                Frequently Asked Question
-              </Chip>
+              <TextStat>Frequently Asked Question</TextStat>
             </div>
 
             <h2
@@ -102,12 +96,7 @@ export default function Faq() {
               panels.
             </p>
 
-            <Button
-              className="mt-6 rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-            >
-              Contact Us
-              <ArrowUpRight />
-            </Button>
+            <PrimaryButton>Contact Us</PrimaryButton>
           </div>
 
           <div className="md:col-span-7 md:col-start-6">
@@ -126,14 +115,18 @@ export default function Faq() {
                   <button
                     aria-expanded={isExpanded}
                     className="flex w-full items-center justify-between gap-4 py-3 text-left text-sm font-medium text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-                    onClick={() => setExpanded(isExpanded ? null : String(index))}
+                    onClick={() =>
+                      setExpanded(isExpanded ? null : String(index))
+                    }
                     type="button"
                   >
                     {faq.question}
                     <span
                       aria-hidden="true"
                       className={`flex size-6 shrink-0 items-center justify-center rounded ${
-                        isExpanded ? "bg-white text-accent" : "bg-accent text-white"
+                        isExpanded
+                          ? "bg-white text-accent"
+                          : "bg-accent text-white"
                       }`}
                     >
                       {isExpanded ? (

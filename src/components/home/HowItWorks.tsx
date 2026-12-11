@@ -5,6 +5,8 @@ import Image from "next/image";
 import { Button, Card, Chip } from "@heroui/react";
 import { ArrowUpRight, PersonPlus } from "@gravity-ui/icons";
 import Sparkle from "@/components/shared/Sparkle";
+import TextStat from "@/components/shared/TextStat";
+import PrimaryButton from "@/components/shared/PrimaryButton";
 
 const steps = [
   {
@@ -84,12 +86,7 @@ export default function HowItWorks() {
         </div>
 
         <div className="mt-4 text-center">
-          <Chip
-            className="border border-accent/40 bg-accent/10 text-accent"
-            variant="tertiary"
-          >
-            How does SMM Panel Work?
-          </Chip>
+          <TextStat>How does SMM Panel Work?</TextStat>
         </div>
 
         <h2
@@ -139,12 +136,7 @@ export default function HowItWorks() {
         </div>
 
         <div className="mt-10 flex justify-center">
-          <Button
-            className="rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-          >
-            Get Started
-            <ArrowUpRight />
-          </Button>
+          <PrimaryButton>Get Started</PrimaryButton>
         </div>
       </div>
     </section>

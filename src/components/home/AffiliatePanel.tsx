@@ -5,6 +5,7 @@ import Image from "next/image";
 import { Button, Chip } from "@heroui/react";
 import { ArrowUpRight, Person } from "@gravity-ui/icons";
 import Sparkle from "@/components/shared/Sparkle";
+import TextStat from "@/components/shared/TextStat";
 
 export default function AffiliatePanel() {
   return (
@@ -12,10 +13,7 @@ export default function AffiliatePanel() {
       aria-labelledby="affiliate-heading"
       className="relative isolate overflow-hidden bg-ink font-display text-white"
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0"
-      >
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         <div className="absolute inset-x-0 top-0 h-1/2 bg-linear-to-b from-accent/15 to-transparent" />
         <div className="absolute right-0 top-0 h-2/3 w-2/3 bg-dot-grid opacity-50" />
         <div className="absolute -top-1/4 left-1/3 h-3/4 w-40 -rotate-12 rounded-full bg-linear-to-b from-white/5 to-transparent blur-2xl" />
@@ -38,18 +36,10 @@ export default function AffiliatePanel() {
             </div>
 
             <div className="mt-4">
-              <Chip
-                className="border border-accent/40 bg-accent/10 text-accent"
-                variant="tertiary"
-              >
-                Affiliate &amp; Child Panel
-              </Chip>
+              <TextStat> Affiliate &amp; Child Panel</TextStat>
             </div>
 
-            <h2
-              className="mt-4 text-2xl font-semibold"
-              id="affiliate-heading"
-            >
+            <h2 className="mt-4 text-2xl font-semibold" id="affiliate-heading">
               <span className="block">Want To Earn Money With Affiliate</span>
               <span className="block text-accent">
                 &amp; Child Panel In Bangladesh?
@@ -68,9 +58,7 @@ export default function AffiliatePanel() {
               Contact Us Now &amp; Start Earning Instantly, Limited Offer.
             </p>
 
-            <Button
-              className="mt-6 rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-            >
+            <Button className="mt-6 rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
               <Person />
               Sign Up for Free
             </Button>

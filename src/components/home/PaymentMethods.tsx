@@ -5,6 +5,8 @@ import Image from "next/image";
 import { Button, Chip } from "@heroui/react";
 import { ArrowUpRight } from "@gravity-ui/icons";
 import Sparkle from "@/components/shared/Sparkle";
+import TextStat from "@/components/shared/TextStat";
+import PrimaryButton from "@/components/shared/PrimaryButton";
 
 export default function PaymentMethods() {
   return (
@@ -30,19 +32,16 @@ export default function PaymentMethods() {
         </div>
 
         <div className="mt-4 text-center">
-          <Chip
-            className="border border-accent/40 bg-accent/10 text-accent"
-            variant="tertiary"
-          >
-            Payment Methods
-          </Chip>
+          <TextStat>Payment Methods</TextStat>
         </div>
 
         <h2
           className="mt-4 text-balance text-center text-2xl font-semibold"
           id="payments-heading"
         >
-          <span className="block text-accent">10+ Payment Methods Available</span>
+          <span className="block text-accent">
+            10+ Payment Methods Available
+          </span>
           <span className="block">For International User and Local Users</span>
         </h2>
 
@@ -54,12 +53,7 @@ export default function PaymentMethods() {
         </p>
 
         <div className="mt-8 flex justify-center">
-          <Button
-            className="rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-          >
-            Create An Account
-            <ArrowUpRight />
-          </Button>
+          <PrimaryButton> Create An Account</PrimaryButton>
         </div>
 
         <Image

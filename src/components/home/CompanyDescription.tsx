@@ -12,6 +12,7 @@ import {
   Ticket,
 } from "@gravity-ui/icons";
 import TextStat from "@/components/shared/TextStat";
+import PrimaryButton from "@/components/shared/PrimaryButton";
 
 type Icon = ComponentType<SVGProps<SVGSVGElement>>;
 
@@ -121,10 +122,7 @@ export default function CompanyDescription() {
               actually leaves room for profit.
             </p>
 
-            <Button className="mt-5 rounded-lg shadow-lg shadow-accent/70 bg-[url('/btn-bg.png')] bg-cover bg-center bg-no-repeat border border-white/70">
-              Get in Touch
-              <ArrowUpRight />
-            </Button>
+            <PrimaryButton> Get in Touch</PrimaryButton>
           </div>
         </div>
 
@@ -159,10 +157,7 @@ export default function CompanyDescription() {
         </div>
 
         <div className="mt-16 flex justify-center">
-          <Button className="rounded-lg shadow-lg shadow-accent/70 bg-[url('/btn-bg.png')] bg-cover bg-center bg-no-repeat border border-white/70">
-            Starting Prices
-            <ArrowUpRight />
-          </Button>
+          <PrimaryButton> Starting Prices</PrimaryButton>
         </div>
       </div>
     </section>

@@ -5,6 +5,8 @@ import type { ComponentProps, Ref } from "react";
 import { Button, Chip } from "@heroui/react";
 import { ArrowUpRight, Minus, Plus } from "@gravity-ui/icons";
 import Sparkle from "@/components/shared/Sparkle";
+import TextStat from "@/components/shared/TextStat";
+import PrimaryButton from "@/components/shared/PrimaryButton";
 
 const audiences = [
   {
@@ -96,18 +98,10 @@ export default function WhoCanBenefit() {
             </div>
 
             <div className="mt-4">
-              <Chip
-                className="border border-accent/40 bg-accent/10 text-accent"
-                variant="tertiary"
-              >
-                Who can benefit
-              </Chip>
+              <TextStat>Who can benefit</TextStat>
             </div>
 
-            <h2
-              className="mt-4 text-2xl font-semibold"
-              id="benefit-heading"
-            >
+            <h2 className="mt-4 text-2xl font-semibold" id="benefit-heading">
               <span className="block">Who Can Benefit From</span>
               <span className="block text-accent">Our SMM Services?</span>
             </h2>
@@ -118,12 +112,7 @@ export default function WhoCanBenefit() {
               budget.
             </p>
 
-            <Button
-              className="mt-6 rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-            >
-              Start Now
-              <ArrowUpRight />
-            </Button>
+            <PrimaryButton> Start Now</PrimaryButton>
           </div>
 
           <div className="flex flex-col gap-3 lg:col-span-6 lg:col-start-7">

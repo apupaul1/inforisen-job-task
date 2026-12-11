@@ -5,6 +5,7 @@ import type { CSSProperties, KeyboardEvent, MouseEvent } from "react";
 import { Chip } from "@heroui/react";
 import Image from "next/image";
 import Sparkle from "@/components/shared/Sparkle";
+import TextStat from "@/components/shared/TextStat";
 
 type Testimonial = {
   id: number;
@@ -17,16 +18,66 @@ const quote =
   "I've been using Inforsen SMM panel services for a few months now and I must say, the results have been nothing short of amazing! My followers has grown significantly, and the engagement on my posts has skyrocketed. Thank you for delivering such an amazing result";
 
 const testimonials: Testimonial[] = [
-  { id: 0, name: "Emily", role: "Social Media Influencer", avatar: "/avatar-emily.svg" },
-  { id: 1, name: "Zin Min Khant", role: "Business Owner", avatar: "/avatar-zin.svg" },
-  { id: 2, name: "Emily", role: "Social Media Influencer", avatar: "/avatar-emily.svg" },
-  { id: 3, name: "Zin Min Khant", role: "Business Owner", avatar: "/avatar-zin.svg" },
-  { id: 4, name: "Emily", role: "Social Media Influencer", avatar: "/avatar-emily.svg" },
-  { id: 5, name: "Zin Min Khant", role: "Business Owner", avatar: "/avatar-zin.svg" },
-  { id: 6, name: "Emily", role: "Social Media Influencer", avatar: "/avatar-emily.svg" },
-  { id: 7, name: "Zin Min Khant", role: "Business Owner", avatar: "/avatar-zin.svg" },
-  { id: 8, name: "Emily", role: "Social Media Influencer", avatar: "/avatar-emily.svg" },
-  { id: 9, name: "Zin Min Khant", role: "Business Owner", avatar: "/avatar-zin.svg" },
+  {
+    id: 0,
+    name: "Emily",
+    role: "Social Media Influencer",
+    avatar: "/avatar-emily.svg",
+  },
+  {
+    id: 1,
+    name: "Zin Min Khant",
+    role: "Business Owner",
+    avatar: "/avatar-zin.svg",
+  },
+  {
+    id: 2,
+    name: "Emily",
+    role: "Social Media Influencer",
+    avatar: "/avatar-emily.svg",
+  },
+  {
+    id: 3,
+    name: "Zin Min Khant",
+    role: "Business Owner",
+    avatar: "/avatar-zin.svg",
+  },
+  {
+    id: 4,
+    name: "Emily",
+    role: "Social Media Influencer",
+    avatar: "/avatar-emily.svg",
+  },
+  {
+    id: 5,
+    name: "Zin Min Khant",
+    role: "Business Owner",
+    avatar: "/avatar-zin.svg",
+  },
+  {
+    id: 6,
+    name: "Emily",
+    role: "Social Media Influencer",
+    avatar: "/avatar-emily.svg",
+  },
+  {
+    id: 7,
+    name: "Zin Min Khant",
+    role: "Business Owner",
+    avatar: "/avatar-zin.svg",
+  },
+  {
+    id: 8,
+    name: "Emily",
+    role: "Social Media Influencer",
+    avatar: "/avatar-emily.svg",
+  },
+  {
+    id: 9,
+    name: "Zin Min Khant",
+    role: "Business Owner",
+    avatar: "/avatar-zin.svg",
+  },
 ];
 
 const maxIndex = testimonials.length - 2;
@@ -64,10 +115,7 @@ export default function Testimonials() {
       aria-labelledby="testimonial-heading"
       className="relative isolate overflow-hidden bg-ink font-display text-white"
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0"
-      >
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         <div className="absolute inset-x-0 top-0 h-1/2 bg-linear-to-b from-accent/8 to-transparent" />
         <div className="absolute left-1/2 top-1/3 size-96 -translate-x-1/2 rounded-full bg-accent/8 blur-3xl" />
       </div>
@@ -85,12 +133,7 @@ export default function Testimonials() {
         </div>
 
         <div className="mt-4 text-center">
-          <Chip
-            className="border border-accent/40 bg-accent/10 text-accent"
-            variant="tertiary"
-          >
-            Testimonial
-          </Chip>
+          <TextStat>Testimonial</TextStat>
         </div>
 
         <h2
@@ -103,8 +146,8 @@ export default function Testimonials() {
 
         <p className="mx-auto mt-3 max-w-2xl text-center text-[11px] leading-relaxed text-white/45">
           Nothing speaks louder than the voices of satisfied customers. At
-          Inforsen, we pride ourselves on the positive impacts we&apos;ve made on
-          clients.
+          Inforsen, we pride ourselves on the positive impacts we&apos;ve made
+          on clients.
         </p>
 
         <div
@@ -123,7 +166,8 @@ export default function Testimonials() {
             }}
           >
             {testimonials.map((testimonial, index) => {
-              const isActive = index === activeIndex || index === activeIndex + 1;
+              const isActive =
+                index === activeIndex || index === activeIndex + 1;
 
               return (
                 <div
@@ -208,7 +252,10 @@ export default function Testimonials() {
             <div className="relative h-0.75 w-full rounded-full bg-white/10">
               <div
                 className="absolute inset-y-0 left-0 rounded-full bg-linear-to-r from-emerald-400 via-yellow-400 to-accent"
-                style={{ width: `${progress}%`, transition: "width 500ms ease" }}
+                style={{
+                  width: `${progress}%`,
+                  transition: "width 500ms ease",
+                }}
               />
 
               {Array.from({ length: tickCount }, (_, tick) => (

@@ -1,80 +1,18 @@
 import Image from "next/image";
-import { LogoTelegram } from "@gravity-ui/icons";
-
-function InstagramGlyph() {
-  return (
-    <svg
-      aria-hidden="true"
-      className="size-5"
-      viewBox="0 0 24 24"
-    >
-      <defs>
-        <linearGradient id="footer-instagram" x1="4" x2="20" y1="20" y2="4">
-          <stop offset="0%" stopColor="#feda75" />
-          <stop offset="35%" stopColor="#fa7e1e" />
-          <stop offset="65%" stopColor="#d62976" />
-          <stop offset="100%" stopColor="#962fbf" />
-        </linearGradient>
-      </defs>
-      <circle cx="12" cy="12" fill="url(#footer-instagram)" r="10" />
-      <rect
-        height="9"
-        rx="2.6"
-        stroke="#fff"
-        strokeWidth="1.5"
-        width="9"
-        x="7.5"
-        y="7.5"
-      />
-      <circle cx="12" cy="12" r="2.2" stroke="#fff" strokeWidth="1.5" />
-      <circle cx="15.4" cy="8.7" fill="#fff" r="0.9" />
-    </svg>
-  );
-}
-
-function FacebookGlyph() {
-  return (
-    <svg aria-hidden="true" className="size-5" viewBox="0 0 24 24">
-      <circle cx="12" cy="12" fill="#1877f2" r="10" />
-      <path
-        d="M13.6 21v-7h2.3l.4-2.8h-2.7V9.5c0-.8.2-1.4 1.4-1.4h1.5V5.6c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v1.9H8.2V14h2.4v7h3Z"
-        fill="#fff"
-      />
-    </svg>
-  );
-}
-
-function XGlyph() {
-  return (
-    <svg aria-hidden="true" className="size-5" fill="currentColor" viewBox="0 0 24 24">
-      <path d="M17.7 3h3.1l-6.8 7.8L22 21h-6.3l-4.9-6.4L5.2 21H2l7.3-8.3L2 3h6.4l4.4 5.9L17.7 3Zm-1.1 16.2h1.7L7.5 4.7H5.7l10.9 14.5Z" />
-    </svg>
-  );
-}
-
-function YoutubeGlyph() {
-  return (
-    <svg aria-hidden="true" className="size-5" viewBox="0 0 24 24">
-      <circle cx="12" cy="12" fill="#f5f5f4" r="10" />
-      <path d="M10 8.2v7.6l6.2-3.8L10 8.2Z" fill="#1c1917" />
-    </svg>
-  );
-}
-
-function TelegramGlyph() {
-  return (
-    <span className="flex size-5 items-center justify-center rounded-full bg-linear-to-br from-sky-600 to-sky-400 text-white">
-      <LogoTelegram className="size-4" />
-    </span>
-  );
-}
+import {
+  SiInstagram,
+  SiFacebook,
+  SiX,
+  SiYoutube,
+  SiTelegram,
+} from "react-icons/si";
 
 const socials = [
-  { label: "Instagram", glyph: <InstagramGlyph /> },
-  { label: "Facebook", glyph: <FacebookGlyph /> },
-  { label: "X", glyph: <XGlyph /> },
-  { label: "YouTube", glyph: <YoutubeGlyph /> },
-  { label: "Telegram", glyph: <TelegramGlyph /> },
+  { label: "Instagram", glyph: <SiInstagram /> },
+  { label: "Facebook", glyph: <SiFacebook /> },
+  { label: "X", glyph: <SiX /> },
+  { label: "YouTube", glyph: <SiYoutube /> },
+  { label: "Telegram", glyph: <SiTelegram /> },
 ];
 
 const quickLinks = [
@@ -259,7 +197,7 @@ export default function Footer() {
         <Image
           alt=""
           aria-hidden="true"
-          className="footer-glass pointer-events-none relative z-0 -mt-[3.65vw] block h-auto w-full select-none"
+          className="footer-glass pointer-events-none relative z-0 mt-[3.65vw] block h-auto w-full select-none"
           height={240}
           sizes="100vw"
           src="/glass effect.png"

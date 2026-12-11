@@ -10,6 +10,7 @@ import {
   Gear,
 } from "@gravity-ui/icons";
 import Sparkle from "@/components/shared/Sparkle";
+import TextStat from "@/components/shared/TextStat";
 
 type Icon = ComponentType<SVGProps<SVGSVGElement>>;
 
@@ -69,12 +70,10 @@ export default function KeyFeatures() {
         </div>
 
         <div className="mt-4 text-center">
-          <Chip
-            className="border border-accent/40 bg-accent/10 text-accent"
-            variant="tertiary"
+          <TextStat
           >
             Key Features
-          </Chip>
+          </TextStat>
         </div>
 
         <h2

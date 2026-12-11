@@ -5,6 +5,7 @@ import { Button, Chip } from "@heroui/react";
 import { ArrowUpRight } from "@gravity-ui/icons";
 import Sparkle from "@/components/shared/Sparkle";
 import TextStat from "@/components/shared/TextStat";
+import PrimaryButton from "@/components/shared/PrimaryButton";
 
 export default function StorySection() {
   return (
@@ -47,10 +48,7 @@ export default function StorySection() {
               and margins that leave room for profit.
             </p>
 
-            <Button className="mt-6 rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent">
-              More About Us
-              <ArrowUpRight />
-            </Button>
+            <PrimaryButton> More About Us</PrimaryButton>
           </div>
 
           <div className="relative mx-auto aspect-square w-full max-w-md">

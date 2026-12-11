@@ -15,10 +15,10 @@ import {
   Wallet,
 } from "@gravity-ui/icons";
 import Sparkle from "@/components/shared/Sparkle";
+import TextStat from "@/components/shared/TextStat";
+import PrimaryButton from "@/components/shared/PrimaryButton";
 
 type Icon = ComponentType<SVGProps<SVGSVGElement>>;
-
-
 
 const advantages: {
   title: string;
@@ -97,10 +97,7 @@ export default function Advantages() {
       aria-labelledby="advantages-heading"
       className="relative isolate overflow-hidden bg-ink font-display text-white"
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0"
-      >
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         <div className="absolute -bottom-48 -left-32 size-96 rounded-full bg-accent/10 blur-3xl" />
         <div className="absolute -bottom-48 -right-32 size-96 rounded-full bg-accent/10 blur-3xl" />
       </div>
@@ -118,12 +115,7 @@ export default function Advantages() {
         </div>
 
         <div className="mt-4 text-center">
-          <Chip
-            className="border border-accent/40 bg-accent/10 text-accent"
-            variant="tertiary"
-          >
-            Advantages
-          </Chip>
+          <TextStat>Advantages</TextStat>
         </div>
 
         <h2
@@ -167,12 +159,7 @@ export default function Advantages() {
         </div>
 
         <div className="mt-10 flex justify-center">
-          <Button
-            className="rounded-lg shadow-lg shadow-accent/40 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-          >
-            See More
-            <ArrowUpRight />
-          </Button>
+          <PrimaryButton>See More</PrimaryButton>
         </div>
       </div>
     </section>
